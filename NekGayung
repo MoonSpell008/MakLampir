@@ -1131,6 +1131,24 @@ https://a181aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/zew
 #KODIPROP:inputstream.adaptive.license_key=5140ef6622446b7f26bacb12f7d7a1ec:ad6be1a83d188dc4bc7782b29a7ffb59
 https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxwo5bmuz5/out/v1/3a73b7f0ef1947bc93027ec75a92cbfa/cenc.mpd
 
+#EXTINF:-1 group-title="MOVIES2" tvg-logo="",Universal Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa7577affd2c5edd8977351452c9c40d:59f6ba8203ca48ff8517d669f9becaa7
+https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ikzf54w3ab/out/v1/b059c92398354db29f915a1e6a6c60b8/cenc.mpd
+
+#EXTINF:-1 group-title="MOVIES2" tvg-logo="",Universal Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f31b7f40d4dbad399c263a036172bb:af1921b17964262e6216a5ddc23ca1ba
+https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cpgrnhjwyw/out/v1/4712ebf656944d2ba083cb495d3bd9d4/cenc.mpd
+
+#EXTINF:-1 group-title="MOVIES2" tvg-logo="",Universal Western
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5b948e0e8ac2b720136307c1ce5ebbe9:22a81876c7b4d9279622de0369228036
+https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hsl78ezsvo/out/v1/ecc6dc6d43a2487890bfe4b1f228b4db/cenc.mpd
+
 #EXTINF:-1 group-title="MOVIES2" tvg-logo="",Star Channel
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aa7ab01b625c45ed87efb861145c06d1:0ef9017b4d625cce20877ee588a408b8
