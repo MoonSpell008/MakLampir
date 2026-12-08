@@ -1392,6 +1392,11 @@ https://tmaxapp.site/8wirwjs76erftg/usanetwork.m3u8
 #EXTINF:-1 group-title="ENTERTAINMENT2",USA Network HD
 https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
 
+#EXTINF:-1 group-title="ENTERTAINMENT2",NBC 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
 #EXTINF:-1 group-title="ENTERTAINMENT2",Hallmark Channel HD
 http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
 
